@@ -1,1 +1,1 @@
-Welcome to the rockpool-blocks wiki!
+Some documentation for using the content blocks on the Rockpool website.
