@@ -1,4 +1,3 @@
-# Production checklist
 Some simple steps to follow before making a site visible to the public.
 
 ## On the Flywheel control panel:
