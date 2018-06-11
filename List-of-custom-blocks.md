@@ -21,6 +21,7 @@ Intended to fit amongst paragraphs of text, images and headings.
 Customisations:
 * Button text
 * Destination URL
+* Open the link in a new tab?
 
 ## Register button
 As above, but launches the registration form instead.
@@ -33,6 +34,7 @@ The words "Learn more" in red font, with a right-facing arrow.
 
 Customisations:
 * Destination URL
+* Open the link in a new tab?
 
 ## Customisable Icon
 Choose one of eight on-brand icons to emphasise a point.
