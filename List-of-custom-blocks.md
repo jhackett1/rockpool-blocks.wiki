@@ -106,6 +106,7 @@ A light grey call-to-action section which launches the registration form.
 Customisations
 * Headline
 * Body content
+* Button text
 
 ## Four columns of stats (red)
 Use this section to show off four healthy statistics or key points about the offering. Has a nifty animation when the user scrolls onto it.
