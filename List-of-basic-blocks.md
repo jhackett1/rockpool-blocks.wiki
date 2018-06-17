@@ -17,3 +17,5 @@ Lay other blocks out into custom grids of two or more columns.
 
 ## Shortcode
 Some classic Wordpress plugins work with shortcodes. You can bridge the gap and make use of those older plugins using this block.
+
+For example, Gravity Forms are traditionally added [using a shortcode](https://github.com/jhackett1/rockpool-blocks/wiki/Using-forms).
