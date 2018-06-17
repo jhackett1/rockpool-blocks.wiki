@@ -14,8 +14,7 @@ In these settings, you can also provide a subtitle and choose whether to display
 ### Without using Gravity forms:
 You could instead specify some HTML form embed code in the **Salesforce Form HTML** box, rather than providing the ID of a Gravity form.
 
-This is useful if you've created a form in external service like Salesforce, and just need to embed it.
-
+This is useful if you've already created a form in external service like Salesforce.
 ## With a shortcode
 This is better for forms that appear in the body of a page, and aren't necessarily part of a call to action at the top of the page.
 
