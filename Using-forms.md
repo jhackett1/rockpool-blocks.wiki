@@ -1,0 +1,22 @@
+There are two ways to use Gravity forms on the website:
+
+## Embedded in a landing page template
+This is best for forms that you want to show prominently at the top of a page as part of a call to action.
+
+First create your form by going to Forms > New form in the Wordpress dashboard. Once saved, record the ID number of the form in the list.
+
+1. Create or start editing your landing page
+2. In the right hand pane, under the **Document** tab and the **Page Attributes** collapsible pane, select the **Landing Page (with form)** template.
+3. Under the **Extended Settings** pane, paste the form ID from earlier into the **Gravity form ID** box.
+
+In these settings, you can also provide a subtitle and choose whether to display dynamically generated contact and call to action sections.
+
+### Not recommended unless you know what you're doing:
+You could instead specify some HTML form embed code in the **Salesforce Form HTML** box, rather than providing the ID of a Gravity form.
+
+## With a shortcode
+This is better for forms that appear in the body of a page, and aren't necessarily part of a call to action at the top of the page.
+
+In the main body of the post or page editor screen, choose the **Shortcode** box and paste in the shortcode of the Gravity form you want to display.
+
+Gravity form shortcodes look like `[gravityform id=2]`, where 2 is the ID of the form you've created.
