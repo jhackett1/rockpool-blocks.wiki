@@ -11,10 +11,16 @@ First create your form by going to Forms > New form in the Wordpress dashboard. 
 
 In these settings, you can also provide a subtitle and choose whether to display dynamically generated contact and call to action sections.
 
+### Integrating with Salesforce
+Using a plugin, a Gravity form can send data to Salesforce as a new lead or case.
+
+Configure this by creating a new gravity form or editing an existing one, then go to the **Settings > Salesforce: Web-to-Lead** tabs. You can map the data collected in the form to those that exist in your Salesforce instance.
+
 ### Without using Gravity forms:
 You could instead specify some HTML form embed code in the **Salesforce Form HTML** box, rather than providing the ID of a Gravity form.
 
 This is useful if you've already created a form in external service like Salesforce.
+
 ## With a shortcode
 This is better for forms that appear in the body of a page, and aren't necessarily part of a call to action at the top of the page.
 
