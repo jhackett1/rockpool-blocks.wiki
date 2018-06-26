@@ -19,7 +19,13 @@ Configure this by creating a new gravity form or editing an existing one, then g
 ### Without using Gravity forms:
 You could instead specify some HTML form embed code in the **Salesforce Form HTML** box, rather than providing the ID of a Gravity form.
 
-This is useful if you've already created a form in external service like Salesforce.
+This is useful if you've already created a form in external service like Salesforce. A form created there can be simply pasted in without any changes.
+
+No field mapping is necessary.
+
+As with any new form, this should be verified by making a test submission.
+
+If you provide some HTML embed code **and a Gravity form ID**, both will be displayed on the page.
 
 ## With a shortcode
 This is better for forms that appear in the body of a page, and aren't necessarily part of a call to action at the top of the page.
