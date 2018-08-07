@@ -120,8 +120,11 @@ Customisations:
 ## Four columns of stats (dark)
 As above, but in a different colour palette
 
+## Three columns of stats (red)
+As above, but with three rather than four stats.
+
 ## Three values
-As above, but missing the fourth.
+As above, but again with three, and in a dark colour scheme.
 
 ## Details
 A light grey section to show off up to five products or offerings, with an icon, some content and an onward "learn more" link for each. Combines several of the above blocks together into a ready-made grid.
