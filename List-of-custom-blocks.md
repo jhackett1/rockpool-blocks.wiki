@@ -67,13 +67,25 @@ Customisations:
 * Captions x3
 
 ## Deal header
-Add interest to the top of a page with a full-width image background, and some text to introduce the page's subject
+Add interest to the top of a page with a full-width image background, some text to introduce the page's subject, a caption and button link.
+
+The button is optional and will vanish if values aren't given. It can be used to link to an anchor on the same page.
 
 Customisations:
 * Background image
 * Headline
 * Body content
 * Caption
+* Button link
+* Button text
+
+## Scroll anchor
+
+A point on the page that can be scrolled to from a hyperlink (such as a button) elsewhere on the page, by using its unique ID.
+
+Customisations:
+
+* ID
 
 ## Image background
 Detail or clarify an offering in style, with this red-accented section.
