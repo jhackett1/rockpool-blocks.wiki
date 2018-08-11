@@ -2,7 +2,7 @@ Some documentation for the Rockpool website, focusing on local development, usin
 
 ## Developing locally
 
-The production site is hosted with [https://getflywheel.com/](Flywheel), so it's easiest to edit the site using their own tool, **[https://local.getflywheel.com/](Local)**. It works with Windows and Mac.
+The production site is hosted with [FLywheel](https://getflywheel.com/), so it's easiest to edit the site using their own tool, **[Local](https://local.getflywheel.com/)**. It works with Windows and Mac.
 
 The site pulled and pushed from the production site using this tool, and there's an option to exclude any database changes from the pushes, so that content added to the website since the last pull isn't overwritten.
 
