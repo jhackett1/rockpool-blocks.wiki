@@ -6,6 +6,9 @@ They're great for building landing pages!
 Insert the Rockpool brand icon between text paragraphs or sections of a page.
 
 ## Dark registration section
+
+**Full width**
+
 A dark grey call-to-action section, with a button that launches the registration form.
 
 Customisations:
@@ -40,6 +43,9 @@ Customisations:
 Choose one of eight on-brand icons to emphasise a point.
 
 ## Half and half
+
+**Full width**
+
 This full-width section is good for emphasising two different points. The two sections have a headline and space for some body text.
 
 The left section is red, the right, grey.
@@ -49,6 +55,9 @@ Customisations:
 * Body content areas x2
 
 ## Image and text
+
+**Full width**
+
 Give a visual treatment to a point with a headline and body text area on the right, and an associated image on the left.
 
 Customisations:
@@ -57,6 +66,9 @@ Customisations:
 * Image
 
 ## Image and text (reversed)
+
+**Full width**
+
 As above, but with the image and text positions flipped.
 
 ## Highlights
@@ -67,6 +79,9 @@ Customisations:
 * Captions x3
 
 ## Deal header
+
+**Full width**
+
 Add interest to the top of a page with a full-width image background, some text to introduce the page's subject, a caption and button link.
 
 The button is optional and will vanish if values aren't given. It can be used to link to an anchor on the same page.
@@ -88,6 +103,9 @@ Customisations:
 * ID
 
 ## Image background
+
+**Full width**
+
 Detail or clarify an offering in style, with this red-accented section.
 
 Customisations:
@@ -95,6 +113,9 @@ Customisations:
 * Content
 
 ## Light grey section
+
+**Full width**
+
 Like above, but with more text and in a lighter palette.
 
 Customisations:
@@ -103,6 +124,9 @@ Customisations:
 * Content
 
 ## Image and text (with button)
+
+**Full width**
+
 A headline, some body text and a button on the left, with an associated image on the right. Dark background. Use it for a secondary call to action.
 
 Customisations
@@ -113,6 +137,9 @@ Customisations
 * Button destination URL
 
 ## Registration section
+
+**Full width**
+
 A light grey call-to-action section which launches the registration form. 
 
 Customisations
@@ -121,6 +148,9 @@ Customisations
 * Button text
 
 ## Four columns of stats (red)
+
+**Full width**
+
 Use this section to show off four healthy statistics or key points about the offering. Has a nifty animation when the user scrolls onto it.
 
 Customisations:
@@ -130,15 +160,27 @@ Customisations:
 * Captions x4
 
 ## Four columns of stats (dark)
+
+**Full width**
+
 As above, but in a different colour palette
 
 ## Three columns of stats (red)
+
+**Full width**
+
 As above, but with three rather than four stats.
 
 ## Three values
+
+**Full width**
+
 As above, but again with three, and in a dark colour scheme.
 
 ## Details
+
+**Full width**
+
 A light grey section to show off up to five products or offerings, with an icon, some content and an onward "learn more" link for each. Combines several of the above blocks together into a ready-made grid.
 
 Blocks like this one can also be made by combining several of the basic and custom blocks listed here together.
