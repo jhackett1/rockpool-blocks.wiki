@@ -6,4 +6,4 @@ The production site is hosted with [Flywheel](https://getflywheel.com/), so it's
 
 The site pulled and pushed from the production site using this tool, and there's an option to exclude any database changes from the pushes, so that content added to the website since the last pull isn't overwritten.
 
-Traditional FTP techniques will still work, and details are available in the Flywheel control panel.
+Traditional FTP techniques will still work, and connection details are available in the Flywheel control panel.
