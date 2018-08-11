@@ -1,4 +1,4 @@
-Some documentation for the Rockpool website, focusing on local development, using the custom branded blocks and forms.
+Some documentation for the Rockpool website, focusing on developing locally, using the [custom branded blocks](https://github.com/jhackett1/rockpool-blocks/wiki/List-of-Rockpool-blocks) and [forms](https://github.com/jhackett1/rockpool-blocks/wiki/Using-forms). There
 
 ## Developing locally
 
